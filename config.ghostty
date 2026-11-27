@@ -1,0 +1,40 @@
+# ~/.config/ghostty/config.ghostty
+# Docs for every option:  ghostty +show-config --default --docs | less
+# Check this file:        ghostty +validate-config
+# Reload while running:   ctrl+shift+,
+
+# --- Font ---------------------------------------------------------------
+# Ghostty ships JetBrains Mono built in and has Nerd Font icons baked in,
+# so no patched fonts needed. See what's installed: ghostty +list-fonts
+font-family = JetBrains Mono
+font-size = 12
+
+# --- Theme --------------------------------------------------------------
+# Browse with previews: ghostty +list-themes
+# Follows your desktop's light/dark setting:
+theme = One Dark Two
+window-theme = ghostty
+
+# --- Window -------------------------------------------------------------
+window-padding-x = 8
+window-padding-y = 6
+window-padding-balance = true
+confirm-close-surface = false
+unfocused-split-opacity = 0.85
+
+# --- Cursor -------------------------------------------------------------
+cursor-style = block
+cursor-style-blink = false
+# Stop shell integration swapping the cursor to a bar at the prompt
+shell-integration-features = no-cursor
+
+# --- Mouse & clipboard --------------------------------------------------
+mouse-hide-while-typing = true
+copy-on-select = clipboard
+
+# --- Keybinds -----------------------------------------------------------
+# Defaults on Linux worth knowing:
+#   ctrl+shift+t  new tab        ctrl+shift+o  split right
+#   ctrl+shift+e  split down     ctrl+alt+arrows  move between splits
+#   ctrl+shift+,  reload config
+# See them all: ghostty +list-keybinds --default
